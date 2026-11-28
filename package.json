@@ -1,0 +1,21 @@
+{
+  "name": "skinforgebew",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "skinforge"
+  ],
+  "scripts": {
+    "dev": "npm run build && wrangler pages dev skinforge/out --port 3000",
+    "build": "node scripts/sync-game-data.mjs && npm --workspace=skinforge run build",
+    "start": "npm run dev",
+    "lint": "npm --workspace=skinforge run lint",
+    "db:migrate": "wrangler d1 migrations apply skinforge --local",
+    "db:migrate:remote": "wrangler d1 migrations apply skinforge --remote",
+    "setup:local": "npm run db:migrate && node scripts/seed-local-owner.mjs",
+    "owner:password:local": "node scripts/update-local-owner-password.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.168.0"
+  }
+}

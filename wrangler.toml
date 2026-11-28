@@ -1,0 +1,9 @@
+name = "skinforge-local"
+compatibility_date = "2026-11-26"
+pages_build_output_dir = "./skinforge/out"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "skinforge"
+database_id = "00000000-0000-0000-0000-000000000001"
+migrations_dir = "migrations"

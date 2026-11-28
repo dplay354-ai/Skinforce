@@ -1,0 +1,4 @@
+SESSION_SECRET=replace-with-a-random-secret-at-least-32-characters
+ADMIN_PANEL_PASSWORD=set-a-private-panel-password-of-at-least-8-characters
+VEX_ACCOUNT_PASSWORD=set-a-private-vex-login-password-of-at-least-6-characters
+VEX_OWNER_ACCOUNT_ID=replace-with-the-vex-account-uuid
